@@ -1,4 +1,6 @@
 # Freie Tage auf der Website aus Anjas Google Kalender - alle 30 Minuten (seit 04.11.2026).
+# Hinweis 01.12.2026: GitHub startet den Zeitplan oft nur alle 6-10 Stunden. Sofort laufen lassen: diese Datei
+# oder .github/verfuegbarkeit/ aendern und hochladen (push) - das startet den Abgleich direkt.
 name: Verfuegbarkeit aus dem Kalender
 on:
   schedule:
