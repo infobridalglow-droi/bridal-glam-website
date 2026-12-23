@@ -659,7 +659,35 @@ body{margin:0;font-family:'Jost',sans-serif;color:var(--mink);background:var(--c
 .service-category-label:first-child{border-top:none;margin-top:.4rem}
 @media(min-width:820px){.service-category-label{font-size:26px;padding-top:2rem;margin-top:3.2rem}}
 .planer-studio{grid-column:1/-1}.studio-wahl{display:flex;gap:10px;align-items:flex-start;font-size:14px;cursor:pointer;line-height:1.45}.studio-wahl input{margin:4px 0 0;accent-color:var(--rgt);flex:0 0 auto;width:17px;height:17px}.studio-wahl em{font-style:normal;color:var(--minkl);font-size:12.5px}
-</style><style id="fotoband">.fotoband{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:77px;background:var(--blush)}.fotoband img{width:100%;height:clamp(190px,46vw,230px);object-fit:cover;display:block;object-position:var(--h)}.fotoband+.sub{padding-top:34px}@media(min-width:820px){.fotoband{margin-top:71px;padding-inline:max(0px,calc((100% - 1765px)/2))}.fotoband img{height:clamp(300px,34vw,600px);object-position:var(--l)}.fotoband+.sub{padding-top:44px}}</style></head><body>
+</style><style id="fotoband">.fotoband{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:77px;background:var(--blush)}.fotoband img{width:100%;height:clamp(190px,46vw,230px);object-fit:cover;display:block;object-position:var(--h)}.fotoband+.sub{padding-top:34px}@media(min-width:820px){.fotoband{margin-top:71px;padding-inline:max(0px,calc((100% - 1765px)/2))}.fotoband img{height:clamp(300px,34vw,600px);object-position:var(--l)}.fotoband+.sub{padding-top:44px}}</style><style id="rechner-einstieg">
+.rechner{display:grid;grid-template-columns:1fr;margin-top:2.4rem}
+.rk{--rose-gold-text:#A35D4E;position:relative;background:#fff;border:1px solid #E3BFB0;border-radius:14px;padding:26px 22px 22px;text-align:center;overflow:hidden;
+ background-image:radial-gradient(120% 90% at 100% 0%,rgba(243,214,203,.75),rgba(243,214,203,0) 60%),radial-gradient(110% 80% at 0% 100%,rgba(246,226,214,.8),rgba(246,226,214,0) 62%);
+ box-shadow:0 10px 30px -18px rgba(150,96,58,.45);display:flex;flex-direction:column;align-items:center}
+.rk+.planer+.rk,.rk+.rk{margin-top:16px}
+.rk-zeichen{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#7C4A3A;
+ background:linear-gradient(135deg,#F6E1D8 0%,#E9BFB0 55%,#D9A292 100%);box-shadow:inset 0 0 0 1px rgba(255,255,255,.7)}
+.rk-zeichen svg{width:26px;height:26px}
+.rk-art{font-family:'Jost',sans-serif;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--rose-gold-text);margin:14px 0 0;font-weight:500}
+.rk .planer-lockruf{margin:8px 0 0;font-size:21px;line-height:1.3;text-wrap:balance}
+.rk-text{text-wrap:balance;font-family:'Jost',sans-serif;font-size:14.5px;font-weight:300;color:var(--mink-light);margin:8px 0 0;max-width:34ch;line-height:1.55}
+.rk-rechnung{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 7px;margin:16px 0 22px;padding:0;list-style:none;font-family:'Jost',sans-serif;font-size:12.5px;color:var(--mink)}
+.rk-rechnung li{padding:5px 11px;border:1px solid #EBD0C4;border-radius:999px;background:rgba(255,255,255,.75)}
+.rk-rechnung .z{border:0;background:none;padding:0 1px;color:#C08C7C;font-size:15px}
+.rk-rechnung li.g{border:0;background:none;padding:0;display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.rk-rechnung .s{padding:5px 11px;border:1px solid #D9A292;border-radius:999px;background:linear-gradient(135deg,#FBEDE6,#F1CFC2);font-weight:500}
+.rk .planer-auf{width:auto;min-width:min(100%,270px);margin:20px 0 0;margin-top:auto;padding:17px 26px;border:0;border-radius:999px;color:#3D2B1F;font-size:12px;font-weight:500;letter-spacing:.2em;
+ background:linear-gradient(135deg,#F3D6CB 0%,#E5B5A5 45%,#D39A8A 100%);box-shadow:0 8px 20px -10px rgba(183,110,121,.7),inset 0 1px 0 rgba(255,255,255,.6)}
+.rk .planer-auf:hover{background:linear-gradient(135deg,#EFCABD 0%,#DDA797 45%,#C98B7B 100%);border-color:transparent}
+.rk .planer-auf:focus-visible{outline:2px solid var(--mink);outline-offset:3px}
+.rk .planer-auf[aria-expanded="true"]{box-shadow:inset 0 0 0 1.5px #C08C7C}
+.rechner>.planer{border-top:0.5px solid var(--blush-border);border-radius:14px;margin-top:14px}
+@media(min-width:900px){.rechner{grid-template-columns:1fr 1fr;column-gap:20px}
+ .rk-braut{grid-column:1;grid-row:1}.rk-gast{grid-column:2;grid-row:1}.rk+.planer+.rk,.rk+.rk{margin-top:0}
+ .rechner>.planer{grid-column:1/-1}.rechner>#planer{grid-row:2}.rechner>#gast-planer{grid-row:3}
+ .rk{padding:32px 30px 28px}.rk .planer-lockruf{font-size:23px}}
+@media(max-width:860px){.rk .planer-auf{font-size:12px;padding:16px 22px}}
+</style></head><body>
 <header class="top solid" id="top"><a class="logo" href="/nl/">The Bridal Glam</a><nav class="inline"><a href="/nl/portfolio/" class="">Portfolio</a><a href="/nl/tarieven/" class="here">Tarieven</a><a href="/nl/over-anja/" class="">Over Anja</a><a href="/nl/aanbevolen/" class="">Partners</a><a href="/nl/contact/" class="">Contact</a></nav><a class="small lang" href="/services/" hreflang="en" lang="en" title="English">EN</a><button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.add('open')"><i></i><i></i><i></i></button></header>
 <div class="menu" id="menu"><button class="close" onclick="this.parentNode.classList.remove('open')">×</button><a href="/nl/" class="">Home</a><a href="/nl/portfolio/" class="">Portfolio</a><a href="/nl/tarieven/" class="here">Tarieven</a><a href="/nl/over-anja/" class="">Over Anja</a><a href="/nl/aanbevolen/" class="">Partners</a><a href="/nl/contact/" class="">Contact</a><a class="small" href="/services/" hreflang="en" lang="en" style="text-decoration:none">EN · English</a></div>
 
@@ -787,11 +815,16 @@ body{margin:0;font-family:'Jost',sans-serif;color:var(--mink);background:var(--c
  <div class="zk"><span class="zk-label">Zondag &amp; feestdagen</span><span class="zk-zahl">+25 % <small>/ +50 %</small></span><span class="zk-text">op de prijs van de styling</span></div>
 </div>
 
+  <div class="rechner">
+  <div class="rk rk-braut"><span class="rk-zeichen" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2.5" width="14" height="19" rx="2.2"/><rect x="7.8" y="5.3" width="8.4" height="3.6" rx=".8"/><path d="M8.4 12.4h.01M12 12.4h.01M15.6 12.4h.01M8.4 15.4h.01M12 15.4h.01M15.6 15.4h.01M8.4 18.4h.01M12 18.4h3.6"/></svg></span><p class="rk-art">Prijscalculator &middot; voor bruiden</p>
   <p class="planer-lockruf">Benieuwd wat jouw dag <em>ongeveer kost</em>?<a class="wa-rund" href="https://wa.me/31623739358?text=Hoi%20Anja%2C%20ik%20vond%20je%20via%20je%20website%20en%20ik%20wil%20graag%20weten%20wat%20mijn%20dag%20kost.%20Mijn%20trouwdatum%20is%20%E2%80%A6%20en%20de%20bruiloft%20is%20in%20%E2%80%A6" target="_blank" rel="noopener" aria-label="Stuur me een WhatsApp"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a></p>
+  <p class="rk-text">Vink aan wat je wilt en zie meteen je totaal.</p>
+  <ul class="rk-rechnung" aria-hidden="true"><li>Make-up</li><li class="z">+</li><li>Haar</li><li class="z">+</li><li>Reiskosten</li><li class="g"><span class="z">=</span><span class="s">Jouw totaal</span></li></ul>
   <button class="planer-auf" id="planer-auf" type="button" aria-expanded="false" aria-controls="planer">
-    <span>Plan je bruidsstyling</span>
+    <span>Bereken mijn trouwdag</span>
     <svg class="pfeil" width="11" height="7" viewBox="0 0 11 7" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 1l4.5 4.5L10 1"/></svg>
   </button>
+  </div>
 
   <div class="planer" id="planer">
     <p class="planer-intro">Kies wat je in gedachten hebt en zie waar je dag op uitkomt. Alles staat er open en bloot bij &mdash; reiskosten, toeslagen en al. Het is een indicatie om mee te plannen, geen offerte: ik bevestig elk detail persoonlijk met je voordat er iets geboekt wordt.</p>
@@ -855,11 +888,15 @@ body{margin:0;font-family:'Jost',sans-serif;color:var(--mink);background:var(--c
   </div>
 
   <!-- Zweiter Rechner, wie auf der englischen Seite. Anja: "Das muss identisch sein." -->
+  <div class="rk rk-gast"><span class="rk-zeichen" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2.5" width="14" height="19" rx="2.2"/><rect x="7.8" y="5.3" width="8.4" height="3.6" rx=".8"/><path d="M8.4 12.4h.01M12 12.4h.01M15.6 12.4h.01M8.4 15.4h.01M12 15.4h.01M15.6 15.4h.01M8.4 18.4h.01M12 18.4h3.6"/></svg></span><p class="rk-art">Prijscalculator &middot; voor gasten &amp; gelegenheden</p>
   <p class="planer-lockruf">Geen bruid, maar wel <em>zo stralen</em>?</p>
+  <p class="rk-text">E&eacute;n bezoek, speciaal voor jou. Zie meteen je prijs.</p>
+  <ul class="rk-rechnung" aria-hidden="true"><li>Make-up</li><li class="z">+</li><li>Haar</li><li class="z">+</li><li>Reiskosten</li><li class="g"><span class="z">=</span><span class="s">Jouw prijs</span></li></ul>
   <button class="planer-auf" id="gast-auf" type="button" aria-expanded="false" aria-controls="gast-planer">
-    <span>Bereken jouw styling</span>
+    <span>Bereken mijn styling</span>
     <svg class="pfeil" width="11" height="7" viewBox="0 0 11 7" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M1 1l4.5 4.5L10 1"/></svg>
   </button>
+  </div>
 
   <div class="planer" id="gast-planer">
     <p class="planer-intro">Voor een bruiloft waar jij gast bent, een gala of een andere gelegenheid &mdash; wanneer ik alleen voor jou kom. Eén bezoek, geen proefsessie. Alles staat er open bij, reiskosten en toeslagen inbegrepen.</p>
@@ -916,6 +953,7 @@ body{margin:0;font-family:'Jost',sans-serif;color:var(--mink);background:var(--c
 
     <button class="planer-senden" id="g-senden" type="button" disabled>Zet dit bij mijn aanvraag</button>
     <button class="planer-senden planer-wa" id="g-wa" type="button" disabled aria-label="Stuur dit naar me via WhatsApp"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>WhatsApp</span></button>
+  </div>
   </div>
 </section>
 
