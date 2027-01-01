@@ -1,9 +1,10 @@
 {
-  "_hinweis": "Gebuchte Hochzeiten fuer die Website. Nur Datum und Anzahl der Braeute, keine Namen. Schreibt Claude, sobald in der Buchungs-App eine Braut auf 'gebucht' geht. 1 = eine zweite Braut darf fragen, 2 = voll.",
+  "_hinweis": "Gebuchte Hochzeiten fuer die Website. Nur Datum und Anzahl der Braeute, keine Namen. tage: eintragen, sobald die Anzahlung da ist (1 = reserviert, eine zweite Braut darf fragen; 2 = voll). bezahlt: Datum zusaetzlich hier eintragen, sobald auch der Hochzeitstag bezahlt ist (die Website sagt dann 'already booked').",
   "tage": {
     "2027-01-09": 1,
     "2027-05-22": 1,
     "2027-05-23": 1,
     "2027-07-01": 1
-  }
+  },
+  "bezahlt": []
 }

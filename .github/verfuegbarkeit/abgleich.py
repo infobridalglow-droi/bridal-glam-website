@@ -6,7 +6,8 @@
 #     KALENDER_GESCHAEFT). Die Adressen stehen nirgends im Repo.
 #   - .github/verfuegbarkeit/gebucht.json (gebuchte Hochzeiten, schreibt Claude).
 # Regeln (Anja, 04.11.2026): Titel beginnt mit "Urlaub" oder "Nicht verfuegbar" = gesperrt.
-#   1 gebuchte Braut = eineBraut, 2 = voll. Nur Daten, keine Namen, keine Gruende.
+#   1 gebuchte Braut = eineBraut, 2 = voll. Steht der Tag auch unter 'bezahlt', kommt er zusaetzlich in 'fest'.
+#   Nur Daten, keine Namen, keine Gruende.
 # Sicherung: Ist ein Kalender nicht lesbar, wird NICHTS geschrieben - lieber eine alte Liste
 #   (die Website faellt nach 30 Tagen selbst auf WhatsApp zurueck) als eine leere, falsche.
 # Aufruf ohne Argumente (GitHub) oder zum Testen: python abgleich.py datei1.ics [datei2.ics ...]
@@ -69,12 +70,15 @@ for name, daten in quellen():
         n += 1
     print(f'{name}: {n} Sperr-Termine')
 
-geb = json.load(open(os.path.join(HIER, 'gebucht.json'))).get('tage', {})
+liste = json.load(open(os.path.join(HIER, 'gebucht.json')))
+geb = liste.get('tage', {})
+bezahlt = {datetime.date.fromisoformat(d) for d in liste.get('bezahlt', [])}
 zahl = {datetime.date.fromisoformat(k): int(v) for k, v in geb.items()
         if datetime.date.fromisoformat(k) >= heute}
 voll = sorted(gesperrt | {d for d, n in zahl.items() if n >= 2})
 eine = sorted(d for d, n in zahl.items() if n == 1 and d not in voll)
 neu = {'stand': heute.isoformat(), 'eineBraut': [d.isoformat() for d in eine],
+       'fest': [d.isoformat() for d in eine if d in bezahlt],
        'voll': [d.isoformat() for d in voll]}
 
 try:
